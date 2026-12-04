@@ -1,0 +1,8 @@
+name: "CodeQL config"
+
+# dist/index.js is the ncc bundle of src/ plus third-party dependencies.
+# Findings there are vendored code; the real sources are scanned under src/.
+paths-ignore:
+  - dist
+  - node_modules
+  - coverage
